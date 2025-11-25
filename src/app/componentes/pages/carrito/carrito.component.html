@@ -1,0 +1,53 @@
+
+<div class="container py-5">
+  <div class="container-fluid py-5">
+    <br><br>
+    <p>Total sin descuento: {{ total | currency:'EUR' }}</p>
+    <p>Descuento por puntos: -{{ total - totalConDescuento | currency:'EUR' }}</p>
+    <p><strong>Total a pagar: {{ totalConDescuento | currency:'EUR' }}</strong></p>
+    <p>Puntos usados: {{ puntos }}</p>
+  </div>
+</div>
+
+<div class="container py-4 text-white bg-dark rounded">
+  <h2 class="mb-4">🛒 Tu Carrito</h2>
+
+  <div *ngIf="productos.length > 0; else carritoVacio">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      <div class="col" *ngFor="let producto of productos">
+        <div class="card h-100 bg-secondary text-light">
+          <img [src]="'/public/' + producto.imagen" class="card-img-top" alt="{{ producto.nombre }}">
+          <div class="card-body">
+            <h5 class="card-title">{{ producto.nombre }}</h5>
+            <p class="card-text">{{ producto.descripcion }}</p>
+            <p class="card-text fw-bold">{{ producto.precio | currency:'EUR':'symbol-narrow':'1.2-2':'es' }}</p>
+            <button class="btn btn-sm btn-outline-light" (click)="eliminarProducto(producto.id)">Eliminar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="my-4 bg-light" />
+    <div class="d-flex justify-content-between align-items-center">
+      <div>
+        <p>Total: {{ total | currency:'EUR':'symbol-narrow':'1.2-2':'es' }}</p>
+        <p>Descuento aplicado: -{{ descuento | currency:'EUR':'symbol-narrow':'1.2-2':'es' }}</p>
+        <h4>Total final: {{ totalConDescuento | currency:'EUR':'symbol-narrow':'1.2-2':'es' }}</h4>
+      </div>
+      <button class="btn btn-outline-danger" (click)="vaciarCarrito()">Vaciar carrito</button>
+    </div>
+  </div>
+
+  <ng-template #carritoVacio>
+    <p class="lead text-center mt-5">Tu carrito está vacío. ¡Añade productos para comenzar!</p>
+  </ng-template>
+</div>
+
+<section class="bottom-banner d-flex align-items-start justify-content-center text-dark text-center">
+    <div>
+        <button class="btn btn-dark vibrar animated-btn m-3" routerLink="/home">Volver</button>
+    </div>
+      <div>
+        <button class="btn btn-dark vibrar animated-btn m-3" routerLink="/productos">Ver Productos</button>
+    </div>
+</section>

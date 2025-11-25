@@ -1,0 +1,54 @@
+/* You can add global styles to this file, and also import other style files */
+
+.vibrar {
+  /* animation: vibrar 0.3s infinite; */
+  animation-delay: 1s;
+}
+
+@keyframes vibrar {
+  0% { transform: translate(0); }
+  25% { transform: translate(-1px, 1px); }
+  50% { transform: translate(1px, -1px); }
+  75% { transform: translate(-1px, 1px); }
+  100% { transform: translate(1px, -1px); }
+}
+
+.vibrar:hover {
+  animation: vibrar 0.3s infinite;
+}
+
+
+.animated-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.animated-btn::after {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 100%;
+  top: 0;
+  left: -100%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: skewX(-20deg);
+  transition: left 0.5s ease;
+  z-index: 1;
+}
+
+.animated-btn:hover::after {
+  left: 100%;
+}
+
+.animated-btn:hover {
+  transform: translateY(-3px) scale(1.15);
+}
+
+.bottom-banner {
+  background-image: url('/banner3.png'); 
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  
+}

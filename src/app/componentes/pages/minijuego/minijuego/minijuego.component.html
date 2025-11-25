@@ -1,0 +1,32 @@
+<!-- <div class="game-container position-relative" style="height: 400px; border: 1px solid #ccc;">
+  <img
+    src="LOGO PANDA.png"
+    [ngStyle]="{ top: posY + 'px', left: posX + 'px' }"
+    class="logo-move position-absolute"
+    (click)="sumaPunto()"
+  />
+</div>
+
+<div class="text-center mt-3">
+  <p>Tiempo: {{ tiempo }}s</p>
+  <p>Puntos: {{ puntos }}</p>
+  <button class="btn btn-dark" (click)="iniciarJuego()" [disabled]="jugando">¡Jugar!</button>
+</div> -->
+
+<div class="container py-5" >
+  <div class="game-container ">
+    <canvas #gameCanvas width="800" height="300"></canvas>
+    <div class="score">Puntuación: {{ puntos }}</div>
+  </div>
+</div>
+<!-- </div> -->
+<div class="row justify-content-center align-items-center text-center">
+  <h2>Temporalmente fuera de servicio</h2>
+  <h4>Disculpen las molestias</h4>
+</div>
+
+<section class="bottom-banner d-flex align-items-start justify-content-center text-dark text-center">
+    <div>
+        <button class="btn btn-dark vibrar animated-btn" routerLink="/home">Volver</button>
+    </div>
+</section>

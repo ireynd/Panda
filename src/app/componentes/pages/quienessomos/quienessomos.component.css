@@ -1,0 +1,18 @@
+.Qs{
+    width: 60%;
+    padding-top:100px;
+}
+.fondo {
+    background-image: url("/banner3.png");
+    background-size: cover;
+    background-repeat:no-repeat;
+    width: 100%;
+}
+
+.bottom-banner {
+  background-image: url('/banner3.png'); 
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  
+}

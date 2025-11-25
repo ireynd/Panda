@@ -1,0 +1,29 @@
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+.grayscale-card img {
+  filter: grayscale(0%);
+  transition: filter 0.3s ease;
+}
+
+.grayscale-card:hover img {
+  filter: grayscale(0%);
+
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.card-footer {
+  background-color: transparent;
+  border-top: none;
+}
+.card.grayscale-card:hover{
+      transform: translateY(-3px) scale(1.05);
+      transition: filter 1s ease;
+
+
+}

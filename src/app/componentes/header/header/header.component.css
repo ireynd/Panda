@@ -1,0 +1,31 @@
+.header {
+  background: #1a1a1a;
+  color: white;
+  padding: 1rem;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-links li {
+  display: inline;
+  margin-left: 1rem;
+}
+.logoHeader {
+  width: 5em;
+}
+.animated-btn::after {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 100%;
+  top: 0;
+  left: -100%;
+  transition: left 0.5s ease;
+  z-index: 1;
+}
+
+.animated-btn:hover {
+  transform: translateY(0px) scale(1.15);
+}

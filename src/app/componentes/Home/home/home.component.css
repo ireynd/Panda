@@ -1,0 +1,51 @@
+
+.container {
+   padding-left: 0 px;
+   padding-right: 0 px;
+}
+.banner {
+  background-image: url('/banner6.png') ;
+  background-size: cover;
+  /* padding-top: 4rem; */
+ 
+  /* min-height: 100%; */
+  /* width: 100%; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ /* width: 100vw; */
+  position: relative;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.btn {
+  background: rgb(255, 255, 255);
+  color: black;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  
+  border-radius: 8px;
+  border: solid 1px;
+  border-color: black;
+}
+
+body {
+  /* width: 100%; */
+}
+
+section {
+ 
+  margin: 0rem;
+  padding: 0rem;
+}
+
+.boton-escapista {
+  transition: top 0.4s ease, left 0.4s ease;
+  z-index: 10;
+}
+
